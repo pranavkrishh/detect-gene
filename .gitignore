@@ -1,0 +1,7 @@
+# Ignore all .pkl files
+*.pkl
+# Ignore variant.summary.txt from local download
+variant_summary.txt
+# ignore checkpoints
+/clinvar/.ipynb_checkpoints/*
+.DS_Store
